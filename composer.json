@@ -1,0 +1,31 @@
+{
+  "name": "ruffzy/wordstat-api",
+  "description": "Yandex.Wordstat API Client",
+  "minimum-stability": "stable",
+  "license": "MIT",
+  "support": {
+    "issues": "https://github.com/ruffzzzy/wordstat-api/issues",
+    "source": "https://github.com/ruffzzzy/wordstat-api"
+  },
+  "authors": [
+    {
+      "name": "Alexey Rassudov",
+      "email": "ruffycru3l@gmail.com",
+      "role": "Creator"
+    }
+  ],
+  "require": {
+    "php": ">=7.2",
+    "ext-json": "*",
+    "guzzlehttp/guzzle": "^6.3|^7.0",
+    "psr/log": "^1.0|^2.0|^3.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Ruffzy\\YandexWordstat\\": "src/"
+    }
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^2.1"
+  }
+}
